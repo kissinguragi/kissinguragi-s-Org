@@ -1,0 +1,6 @@
+{
+  "name": "NexusAdmin",
+  "description": "Backend dashboard for managing user data and content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
